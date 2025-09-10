@@ -83,7 +83,7 @@ Email: [brian.horsak@fhstp.ac.at](mailto:brian.horsak@fhstp.ac.at)
 ---
 
 ## Citation
-Please cite the following reference(s) if you use autoSIM:
+Please cite the following reference(s) if you use this code:
 
 Horsak, B., Simonlehner, M., Quehenberger, V., Dumphart, B., Slijepčević, D., Kranzl, A., 2025. A gait lab in your pocket? Accuracy and reliability of monocular smartphone-based markerless 3D gait analysis in pathological gait. Gait & Posture, ESMAC 2025 Abstract 121, 91–92. https://doi.org/10.1016/j.gaitpost.2025.07.102
 
