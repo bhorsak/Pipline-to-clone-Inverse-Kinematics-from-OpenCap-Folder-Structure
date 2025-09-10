@@ -1,0 +1,1 @@
+Content of this folder deleted. It is there to Show how the original file structure of OpenCap data looked like.
